@@ -1,0 +1,36 @@
+// VariableTypes: constant, mutable, enum or object
+const int age = 10;
+mut str name = "Small Kid";
+type enum weather = {
+    RAINY: 0,
+    SUNNY: 1
+} // usage example: `mut enum current_weather = weather.RAINY`
+type object user = {
+    name: "Daemon16",
+    age: 16
+} // usage example: `mut str name = user.name` or vice versa `user.name = "new value"`
+
+// VariableValueTypes ->
+mut int a;
+mut str b;
+mut bool c;
+mut float d;
+mut emum e;
+// and their const varients
+
+// arithmatic expressions
+a + b - c / d * e ** f
+a++
+b--
+// logical expressions
+a || b && c ! d << e >> f < g > h 
+// >> - right shift << - left shift  < & > = LT GT
+
+
+func title(argc, argv[]){
+    // source
+}
+
+// standard functions
+println("Argument")
+readln()
